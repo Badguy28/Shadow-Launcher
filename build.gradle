@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+    namespace 'com.shadow.launcher'
+    compileSdk 34
+    defaultConfig { applicationId 'com.shadow.launcher'; minSdk 26; targetSdk 34; versionCode 3; versionName '1.0' }
+}
+// picks up every Java file in the main folder
+copy { from projectDir; include '*.java'; into 'src/main/java' }
